@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <title>Intervija ar IT speciālistu / Интервью с ИТ-специалистом</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f4f6f9;
+            line-height: 1.6;
+        }
+        h1, h2, h3 {
+            color: #1e3a8a;
+            transition: 0.3s;
+        }
+        .lang-switch {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: white;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+        button {
+            padding: 8px 15px;
+            cursor: pointer;
+            border: 1px solid #1e3a8a;
+            background: white;
+            color: #1e3a8a;
+            font-weight: bold;
+            border-radius: 5px;
+            margin: 0 5px;
+        }
+        button.active {
+            background: #1e3a8a;
+            color: white;
+        }
+        .question {
+            font-weight: bold;
+            margin-top: 15px;
+            color: #333;
+        }
+        .answer {
+            margin-left: 20px;
+            margin-bottom: 10px;
+            border-left: 3px solid #1e3a8a;
+            padding-left: 15px;
+        }
+        section {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+        }
+    </style>
+</head>
+<body>
+
+<div class="lang-switch">
+    <button id="btn-lv" class="active" onclick="setLang('lv')">LV</button>
+    <button id="btn-ru" onclick="setLang('ru')">RU</button>
+</div>
+
+<h1 id="main-title">Intervija ar IT speciālistu</h1>
+
+<section>
+    <h2 id="sec1-title">Stereotipu laušana</h2>
+    <h3 id="sec1-sub1">“Ģēniji” un matemātika</h3>
+
+    <p class="question" id="q1">— Pastāv uzskats, ka, lai strādātu IT, jābūt matemātikas ģēnijam. Cik bieži ikdienā izmantojat sarežģītas formulas?</p>
+    <p class="answer" id="a1">— Rakstot kodu, galvenokārt strādā ar algoritmiem, cikliem, masīviem un datu struktūrām. Pamata algebra un proporcijas ir ikdiena, taču bez izpratnes par datu masīvu loģiku nav iespējams izveidot efektīvu kodu.</p>
+
+    <p class="question" id="q2">— Kā ar spēļu izstrādi? Cik svarīga tur ir augstākā matemātika?</p>
+    <p class="answer" id="a2">— Tur nepieciešama ģeometrija un lineārā algebra. Lai veidotu 3D pasaules vai fizikas sistēmas, jāizprot, kā objekti mijiedarbojas telpā.</p>
+
+    <p class="question" id="q3">— Vai tas nozīmē, ka bez augstākās matemātikas IT nav iespējams?</p>
+    <p class="answer" id="a3">— Ne visos amatos, bet profesionālai izaugsmei algoritmu un datu struktūru pārzināšana ir obligāta. Bez šīs bāzes programmētāju mūsdienās viegli aizstās mākslīgais intelekts.</p>
+</section>
+
+<section>
+    <h3 id="sec2-sub1">Vientulība un darba vide</h3>
+
+    <p class="question" id="q4">— Pastāv stereotips, ka programmētāji ir vientuļnieki. Cik daudz laika aizņem komunikācija?</p>
+    <p class="answer" id="a4">— Lielos uzņēmumos sapulces bieži ir birokrātisks standarts investoriem. Tajā pašā laikā svarīgākos un sarežģītākos posmus joprojām izstrādā noslēgti eksperti ("hikani"), kuriem nepieciešams maksimāls fokuss bez liekas pļāpāšanas.</p>
+
+    <p class="question" id="q5">— Kā mākslīgais intelekts ietekmē darba atrašanu?</p>
+    <p class="answer" id="a5">— Atrast pirmo darbu šobrīd ir simtiem reižu grūtāk. Uzņēmumi vairs nevēlas apmācīt iesācējus, jo vienkāršos uzdevumus tagad veic MI rīki.</p>
+</section>
+
+<section>
+    <h2 id="sec3-title">Ieteikumi jauniešiem</h2>
+    <p class="question" id="q6">— Kādu padomu dotu 16 gadus vecam jaunietim?</p>
+    <p class="answer" id="a6">— Nebaidīties sākt, bet rēķināties ar milzīgu konkurenci. Sāc ar maziem projektiem un reālu pieredzi, nevis tikai teoriju.</p>
+</section>
+
+<script>
+    const content = {
+        lv: {
+            title: "Intervija ar IT speciālistu",
+            sec1: "Stereotipu laušana",
+            sec1sub1: "“Ģēniji” un matemātika",
+            sec2sub1: "Vientulība un darba vide",
+            sec3: "Ieteikumi jauniešiem",
+            q1: "— Pastāv uzskats, ka, lai strādātu IT, jābūt matemātikas ģēnijam. Cik bieži ikdienā izmantojat sarežģītas formulas?",
+            a1: "— Rakstot kodu, galvenokārt strādā ar algoritmiem, cikliem, masīviem un datu struktūrām. Pamata algebra un proporcijas ir ikdiena, taču bez izpratnes par datu masīvu loģiku nav iespējams izveidot efektīvu kodu.",
+            q2: "— Kā ar spēļu izstrādi? Cik svarīga tur ir augstākā matemātika?",
+            a2: "— Tur nepieciešama ģeometrija un lineārā algebra. Lai veidotu 3D pasaules vai fizikas sistēmas, jāizprot, kā objekti mijiedarbojas telpā.",
+            q3: "— Vai tas nozīmē, ka bez augstākās matemātikas IT nav iespējams?",
+            a3: "— Ne visos amatos, bet profesionālai izaugsmei algoritmu un datu struktūru pārzināšana ir obligāta. Bez šīs bāzes programmētāju mūsdienās viegli aizstās mākslīgais intelekts.",
+            q4: "— Pastāv stereotips, ka programmētāji ir vientuļnieki. Cik daudz laika aizņem komunikācija?",
+            a4: "— Lielos uzņēmumos sapulces bieži ir birokrātisks standarts investoriem. Tajā pašā laikā svarīgākos un sarežģītākos posmus joprojām izstrādā noslēgti eksperti, kuriem nepieciešams maksimāls fokuss.",
+            q5: "— Kā mākslīgais intelekts ietekmē darba atrašanu?",
+            a5: "— Atrast pirmo darbu šobrīd ir simtiem reižu grūtāk. Uzņēmumi vairs nevēlas apmācīt iesācējus, jo vienkāršos uzdevumus tagad veic MI rīki.",
+            q6: "— Kādu padomu dotu 16 gadus vecam jaunietim?",
+            a6: "— Nebaidīties sākt, bet rēķināties ar milzīgu konkurenci. Sāc ar maziem projektiem un reālu pieredzi, nevis tikai teoriju."
+        },
+        ru: {
+            title: "Интервью с ИТ-специалистом",
+            sec1: "Разрушение стереотипов",
+            sec1sub1: "«Гении» и математика",
+            sec2sub1: "Одиночество и рабочая среда",
+            sec3: "Советы молодежи",
+            q1: "— Существует мнение, что для работы в ИТ нужно быть гением математики. Как часто вы используете сложные формулы?",
+            a1: "— В коде важны алгоритмы, циклы и массивы. Базовая алгебра нужна каждый день, но без понимания логики массивов данных невозможно написать эффективный код.",
+            q2: "— А как насчет геймдева? Насколько там важна высшая математика?",
+            a2: "— Там критична геометрия и линейная алгебра. Чтобы строить 3D миры и физику, нужно понимать, как объекты взаимодействуют в пространстве.",
+            q3: "— Значит ли это, что без высшей математики в ИТ делать нечего?",
+            a3: "— Не везде, но для роста знание алгоритмов и структур данных — обязательно. Без этой базы программиста сегодня легко заменит нейросеть.",
+            q4: "— Стереотип гласит, что программисты — одиночки. Сколько времени занимает общение?",
+            a4: "— В больших компаниях созвоны — это часто бюрократия для инвесторов. При этом самые важные и сложные части систем до сих пор пишут закрытые спецы-хиканы, которым нужен фокус, а не болтовня.",
+            q5: "— Как ИИ влияет на поиск работы?",
+            a5: "— Найти первую работу сейчас в 100 раз сложнее. Компании не хотят учить джунов с нуля, так как простые задачи теперь делает ИИ.",
+            q6: "— Какой совет дадите 16-летнему подростку?",
+            a6: "— Не бояться начинать, но готовиться к бешеной конкуренции. Начинай с реальных проектов, а не только с теории."
+        }
+    };
+
+    function setLang(lang) {
+        document.getElementById('main-title').innerText = content[lang].title;
+        document.getElementById('sec1-title').innerText = content[lang].sec1;
+        document.getElementById('sec1-sub1').innerText = content[lang].sec1sub1;
+        document.getElementById('sec2-sub1').innerText = content[lang].sec2sub1;
+        document.getElementById('sec3-title').innerText = content[lang].sec3;
+        
+        for (let i = 1; i <= 6; i++) {
+            document.getElementById('q' + i).innerText = content[lang]['q' + i];
+            document.getElementById('a' + i).innerText = content[lang]['a' + i];
+        }
+
+        document.getElementById('btn-lv').classList.toggle('active', lang === 'lv');
+        document.getElementById('btn-ru').classList.toggle('active', lang === 'ru');
+    }
+</script>
+
+</body>
+</html>
